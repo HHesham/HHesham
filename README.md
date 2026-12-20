@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+<p align="center">
+  <a href="https://www.toptal.com/developers/resume/ahmed-hesham#NEd6pG">
+    <img src="./assets/toptal-badge.svg" alt="Toptal - Top 3% Talent" width="200" />
+  </a>
+</p>
+
 <!--
 **HHesham/HHesham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
